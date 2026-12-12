@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <!-- Core pages -->
   <url>
@@ -48,7 +49,7 @@
   <!-- Blog index (hub) -->
   <url>
     <loc>https://cardioiq.health/blog/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -149,7 +150,7 @@
   </url>
   <url>
     <loc>https://cardioiq.health/blog/longevity-blood-tests/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -225,6 +226,25 @@
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <!-- ADDED 2026-12-12: Pillar 6 long-horizon article (EN + KA, hreflang-paired). -->
+  <url>
+    <loc>https://cardioiq.health/blog/heart-health-trend-not-test/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardioiq.health/blog/heart-health-trend-not-test/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://cardioiq.health/ka/blog/heart-health-trend-not-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardioiq.health/blog/heart-health-trend-not-test/"/>
+  </url>
+  <url>
+    <loc>https://cardioiq.health/ka/blog/heart-health-trend-not-test/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardioiq.health/blog/heart-health-trend-not-test/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://cardioiq.health/ka/blog/heart-health-trend-not-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardioiq.health/blog/heart-health-trend-not-test/"/>
   </url>
 <url>
   <loc>https://cardioiq.health/blog/apob-ldl-nonhdl-tg-comparison/</loc>
